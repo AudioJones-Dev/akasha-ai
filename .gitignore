@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# Node (future web control plane)
+node_modules/
+.next/
+*.tsbuildinfo
+
+# Local data — never commit media or derived artifacts
+data/
+*.sqlite3
+*.db
+
+# Environment & editors
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/
